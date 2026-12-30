@@ -81,7 +81,6 @@ I am an Artificial Intelligence Engineering student at East Port Said National U
 - **Car Price Prediction (Collaborative):** Machine learning valuation system co-developed on `ahmedhalawa215-stack/Car_Price_prediction` and deployed on Streamlit.
 - **Face Recognition Web Application:** Deployed browser-accessible computer vision application hosted on Streamlit Community Cloud.
 - **CV App Suite:** Interactive computer vision web application suite deployed on Streamlit.
-- **Weather App & Login System:** Frontend web engineering applications built with JavaScript, HTML5, and CSS3.
 - **AI Dog Detection System (Team Lead):** Real-time computer vision detection and verification software; awarded 3rd Place at the Faculty of Engineering Projects Competition.
 - **AI Anti-Cheating Exam Surveillance System:** Real-time face detection monitoring software presented at the Al-Azhar University Technology and Engineering Exhibition.
 - **AI Voice Assistant:** Interactive software prototype combining speech interaction APIs and computer vision.
