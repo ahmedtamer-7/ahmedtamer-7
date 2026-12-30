@@ -1,4 +1,6 @@
-## Hi, I'm Ahmed Tamer
+<p align="center">
+  <img src="./assets/banner.svg" alt="Ahmed Tamer - AI and Software Engineering" width="100%" />
+</p>
 
 <p>
   <a href="https://github.com/ahmedtamer-7"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-ahmedtamer--7-181717?style=flat-square&logo=github&logoColor=white" /></a>
